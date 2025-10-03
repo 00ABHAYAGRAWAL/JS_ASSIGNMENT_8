@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Assignment 8</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>JavaScript Assignment 8</h1>
+
+    <h2>Q1. Find the Smaller Angle</h2>
+    <pre>
+function Minimal_Angle(hour, minute) {
+    hour = hour % 12;
+    let hourAngle = (30 * hour) + (0.5 * minute);
+    let minuteAngle = 6 * minute;
+    let diff = Math.abs(hourAngle - minuteAngle);
+    return Math.min(diff, 360 - diff);
+}
+console.log(Minimal_Angle(3, 30)); 
+console.log(Minimal_Angle(12, 0)); 
+console.log(Minimal_Angle(9, 0));
+    </pre>
+    <div class="result">Output: 75, 0, 90</div>
+
+    <h2>Q2. Leap Year Check</h2>
+    <pre>
+function Check_Leap(year) {
+    if (year % 400 === 0) return true;
+    else if (year % 100 === 0) return false;
+    else if (year % 4 === 0) return true;
+    return false;
+}
+console.log(Check_Leap(2000));
+console.log(Check_Leap(1900));
+console.log(Check_Leap(2024));
+console.log(Check_Leap(2023));
+    </pre>
+    <div class="result">Output: true, false, true, false</div>
+
+    <h2>Q3. Perfect Number Check</h2>
+    <pre>
+function Perfect_Check(N) {
+    let sum = 0;
+    for (let i = 1; i <= N/2; i++) {
+        if (N % i === 0) sum += i;
+    }
+    return sum === N;
+}
+console.log(Perfect_Check(6));
+console.log(Perfect_Check(28));
+console.log(Perfect_Check(12));
+console.log(Perfect_Check(496));
+    </pre>
+    <div class="result">Output: true, true, false, true</div>
+
+    <h2>Q4. Reverse a Number</h2>
+    <pre>
+function Reverse_Number(N) {
+    let rev = 0;
+    while (N > 0) {
+        let digit = N % 10;
+        rev = rev * 10 + digit;
+        N = Math.floor(N / 10);
+    }
+    return rev;
+}
+console.log(Reverse_Number(1234));
+console.log(Reverse_Number(98765));
+console.log(Reverse_Number(1000));
+    </pre>
+    <div class="result">Output: 4321, 56789, 1</div>
+
+    <h2>Q5. Substring Check</h2>
+    <pre>
+function Substring_Check(str1, str2) {
+   return str2.includes(str1);
+}
+console.log(Substring_Check("hello", "helloworld"));
+console.log(Substring_Check("world", "helloworld"));
+console.log(Substring_Check("test", "helloworld"));
+console.log(Substring_Check("abc", "abcd"));
+    </pre>
+    <div class="result">Output: true, true, false, true</div>
+
+    <footer>
+      Assignment by PrepBuddy © 2025
+    </footer>
+  </div>
+</body>
+</html>
+
+
+
+
+    <script src="./script.js"></script>
+</body>
+</html>
